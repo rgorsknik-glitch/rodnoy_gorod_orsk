@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Рекламное агентство «Родной Город» — Орск</title>
+  <meta name="description" content="Рекламное агентство «Родной Город» в г. Орск: наружная реклама, вывески, баннеры, полиграфия, брендирование транспорта и аренда рекламных конструкций." />
+  <meta name="theme-color" content="#1e3a8a" />
+  <style>
+    :root{
+      --bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;
+      --blue:#1e3a8a;--blue-2:#2563eb;--red:#dc2626;--soft:#eff6ff;--r:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand-text strong{display:block;font-size:17px;line-height:1.1;letter-spacing:-.01em;color:var(--blue)}
+    .brand-text span{display:block;font-size:12px;color:var(--muted)}
+    .nav-links{display:flex;gap:18px;font-size:14px;font-weight:600;color:var(--muted)}
+    .nav-links a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;border:1px solid transparent;cursor:pointer;transition:.18s}
+    .btn-primary{background:var(--blue);color:#fff}
+    .btn-primary:hover{background:var(--blue-2)}
+    .btn-vk{background:#0077ff;color:#fff}
+    .btn-vk:hover{background:#0066db}
+    .btn-outline{background:#fff;color:var(--ink);border-color:var(--line)}
+    .btn-outline:hover{border-color:var(--blue);color:var(--blue)}
+    .hero{padding:36px 0 28px}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--blue);font-size:13px;font-weight:700;margin-bottom:14px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--red)}
+    h1{margin:0 0 12px;font-size:clamp(28px,4.2vw,44px);line-height:1.12;letter-spacing:-.02em}
+    .lead{margin:0 0 20px;font-size:16px;color:var(--muted);max-width:56ch}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+    .stat b{display:block;font-size:18px;color:var(--blue)}
+    .stat span{font-size:12px;color:var(--muted)}
+    .hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 12px 30px rgba(15,23,42,.06)}
+    .hero-card img{width:100%;height:300px;object-fit:cover;display:block;background:#e2e8f0}
+    .hero-card-cap{padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+    section{padding:28px 0}
+    h2{margin:0 0 6px;font-size:clamp(22px,3vw,30px);letter-spacing:-.01em}
+    .sub{margin:0 0 18px;color:var(--muted);font-size:15px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+    .ico{width:42px;height:42px;border-radius:12px;background:var(--soft);color:var(--blue);display:grid;place-items:center;margin-bottom:10px}
+    .card h3{margin:0 0 6px;font-size:17px}
+    .card p{margin:0;font-size:14px;color:var(--muted)}
+    .card-link{font-size:13px;font-weight:700;color:var(--blue);display:inline-flex;align-items:center;gap:4px;cursor:pointer;background:none;border:none;padding:0;text-align:left}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .photo{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#e2e8f0;aspect-ratio:4/3;cursor:pointer}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:.25s}
+    .photo:hover img{transform:scale(1.04)}
+    .photo span{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(15,23,42,.78);color:#fff;font-size:12px;font-weight:600;padding:6px 9px;border-radius:10px}
+    .order-box{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+    .lbl{display:block;font-size:13px;font-weight:700;margin-bottom:8px;color:var(--ink)}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+    .tag{padding:9px 13px;border-radius:11px;border:1px solid var(--line);background:#f8fafc;font-size:13px;font-weight:600;cursor:pointer;user-select:none;transition:.15s}
+    .tag.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+    .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+    input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+    textarea{min-height:84px;resize:vertical;margin-bottom:12px}
+    .preview{background:#f1f5f9;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+    .preview pre{margin:0;white-space:pre-wrap;font:inherit;font-size:13.5px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+    .preview-btns{display:flex;flex-direction:column;gap:8px}
+    .contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .c-item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+    .c-item small{display:block;color:var(--muted);font-size:12px;margin-bottom:4px}
+    .c-item b{font-size:15px}
+    footer{margin-top:26px;padding:22px 0;border-top:1px solid var(--line);background:#fff;color:var(--muted);font-size:13px}
+    .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+    .modal{position:fixed;inset:0;background:rgba(15,23,42,.86);display:none;align-items:center;justify-content:center;padding:16px;z-index:60}
+    .modal.open{display:flex}
+    .modal img{max-width:100%;max-height:88vh;border-radius:14px}
+    .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;font-size:13px;font-weight:600;display:none;z-index:70}
+    @media(max-width:860px){
+      .hero-grid,.order-box,.grid-3,.contacts{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .nav-links{display:none}
+      .fields{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand">
+        <svg width="42" height="36" viewBox="0 0 84 72" fill="none" aria-hidden="true">
+          <rect x="2" y="6" width="16" height="60" rx="2" fill="#1e3a8a"/>
+          <path d="M24 6H48C59 6 66 13 66 24C66 35 59 42 48 42H24V6Z" fill="#1e3a8a"/>
+          <circle cx="43" cy="24" r="8" fill="#ffffff"/>
+          <path d="M40 34H82V46H54V66H40V34Z" fill="#dc2626"/>
+        </svg>
+        <div class="brand-text">
+          <strong>РОДНОЙ ГОРОД</strong>
+          <span>рекламное агентство • Орск</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Услуги</a>
+        <a href="#works">Портфолио</a>
+        <a href="#order">Заявка</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn btn-primary" href="#order">Рассчитать заказ</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="badge"><span class="dot"></span>Работаем по Орску и Восточному Оренбуржью</div>
+          <h1>Наружная реклама, вывески и печать под ключ</h1>
+          <p class="lead">Помогаем бизнесу привлекать клиентов: изготавливаем и монтируем вывески, баннеры, стенды, оклеиваем транспорт и размещаем рекламу на городских конструкциях.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+73537218080">Позвонить: +7 (3537) 21-80-80</a>
+            <a class="btn btn-vk" href="https://vk.me" target="_blank" rel="noopener">Написать в ВКонтакте</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>Под ключ</b><span>дизайн, печать и монтаж</span></div>
+            <div class="stat"><b>Свой цех</b><span>контроль сроков и качества</span></div>
+            <div class="stat"><b>4 города</b><span>Орск, Новотроицк, Гай</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="photo-07.jpg" alt="Объёмные буквы и оформление фасада — РА Родной Город" onerror="this.src='photos/photo-07.jpg'">
+          <div class="hero-card-cap">
+            <span>Пример оформления фасада и объёмных букв</span>
+            <a href="#works" style="color:var(--blue);font-weight:700">Все работы →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Наши услуги</h2>
+      <p class="sub">Выберите направление — подготовим макет, подберём материалы и рассчитаем стоимость.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div>
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4"/></svg></div>
